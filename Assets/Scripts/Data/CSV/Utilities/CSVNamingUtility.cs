@@ -1,5 +1,6 @@
 using System.Text.RegularExpressions;
 using GuildMaster.Data;
+using TacticalTileGame.Data;
 
 namespace GuildMaster.CSV
 {

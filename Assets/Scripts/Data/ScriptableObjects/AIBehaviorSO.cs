@@ -1,6 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
-using GuildMaster.Battle; // JobClass를 위해 추가
+using TacticalTileGame.Data; // JobClass를 위해 추가
 using GuildMaster.Data;
 
 namespace GuildMaster.Battle

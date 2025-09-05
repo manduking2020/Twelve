@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections.Generic;
 using System.IO;
 using GuildMaster.Data;
+using TacticalTileGame.Data;
 
 namespace GuildMaster.CSV
 {

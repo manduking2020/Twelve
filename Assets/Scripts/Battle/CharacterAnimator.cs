@@ -33,8 +33,6 @@ namespace TwelveGame.Battle
             originalScale = transform.localScale;
             originalRotation = transform.localEulerAngles;
             originalPosition = transform.localPosition;
-            
-            Debug.Log($"🎭 CharacterAnimator 초기화: {name}");
         }
         
         /// <summary>
@@ -43,8 +41,6 @@ namespace TwelveGame.Battle
         public void PlayAttackAnimation()
         {
             if (isPlayingAttack) return;
-            
-            Debug.Log($"⚔️ Attack 애니메이션 시작: {name}");
             
             // 현재 진행 중인 idle 애니메이션 중지
             StopIdleAnimation();
@@ -62,8 +58,6 @@ namespace TwelveGame.Battle
         public void PlayIdleAnimation()
         {
             if (isPlayingAttack) return;
-            
-            Debug.Log($"😴 Idle 애니메이션 시작: {name}");
             
             if (currentIdleCoroutine != null)
                 StopCoroutine(currentIdleCoroutine);
@@ -113,8 +107,6 @@ namespace TwelveGame.Battle
             transform.localPosition = originalPosition;
             
             isPlayingAttack = false;
-            
-            Debug.Log($"✅ Attack 애니메이션 완료: {name}");
             
             // Attack 완료 후 idle 애니메이션 시작
             PlayIdleAnimation();

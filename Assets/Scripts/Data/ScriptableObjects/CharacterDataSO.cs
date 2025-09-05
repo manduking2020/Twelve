@@ -136,7 +136,7 @@ namespace GuildMaster.Data
             return tacticalCharacters.FirstOrDefault(c => c.characterId == id);
         }
         
-        public List<CharacterData> GetTacticalCharactersByClass(TacticalTileGame.Data.CharacterClass characterClass)
+        public List<CharacterData> GetTacticalCharactersByClass(TacticalTileGame.Data.JobClass characterClass)
         {
             return tacticalCharacters.Where(c => c.jobClass == (JobClass)characterClass).ToList();
         }

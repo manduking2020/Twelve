@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: "CHAR111_\uB300\uD604\uBBF8\uB124\uB974\uBC14"
   m_EditorClassIdentifier: GuildMaster::CharacterData
   characterName: "\uB300\uD604\uC790 \uBBF8\uB124\uB974\uBC14"
-  characterIcon: {fileID: 0}
-  buttonIcon: {fileID: 0}
+  characterIcon: {fileID: -2966200626249415253, guid: c4b8fe53c5fd06d469fa06a9cfea1541, type: 3}
+  buttonIcon: {fileID: -2966200626249415253, guid: c4b8fe53c5fd06d469fa06a9cfea1541, type: 3}
   hp: 1200
   attackPower: 150
   spawnPrefab: {fileID: 0}

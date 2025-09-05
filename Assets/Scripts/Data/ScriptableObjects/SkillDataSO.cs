@@ -56,7 +56,7 @@ namespace GuildMaster.Data
         
         [Header("상태 효과 리스트 (TacticalSkillDataSO에서 통합)")]
         public List<TacticalStatusEffect> tacticalStatusEffects = new List<TacticalStatusEffect>();
-        public CharacterClass requiredClass = CharacterClass.Warrior; // TacticalSkillDataSO에서 통합
+        public JobClass requiredClass = JobClass.Warrior; // TacticalSkillDataSO에서 통합
         public GameObject particleEffectPrefab; // TacticalSkillDataSO에서 통합
         public int maxTargets = 1;
         public bool piercing = false;

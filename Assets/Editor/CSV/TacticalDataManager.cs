@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections.Generic;
 using System.Linq;
 using GuildMaster.Data;
+using TacticalTileGame.Data;
 
 namespace TacticalTileGame.Data
 {
@@ -171,7 +172,7 @@ namespace TacticalTileGame.Data
         /// <summary>
         /// 클래스별 캐릭터 목록 가져오기 (통합 데이터베이스 사용)
         /// </summary>
-        public List<CharacterData> GetCharactersByClass(CharacterClass characterClass)
+        public List<CharacterData> GetCharactersByClass(JobClass characterClass)
         {
             if (mainDatabase == null) return new List<CharacterData>();
             return mainDatabase.GetTacticalCharactersByClass(characterClass);
@@ -214,7 +215,7 @@ namespace TacticalTileGame.Data
         /// <summary>
         /// 클래스별 사용 가능한 스킬 목록 가져오기
         /// </summary>
-        public List<SkillDataSO> GetSkillsByClass(CharacterClass characterClass)
+        public List<SkillDataSO> GetSkillsByClass(JobClass characterClass)
         {
             return skillDatabase.Values
                 .Where(skill => skill.requiredClass == characterClass)

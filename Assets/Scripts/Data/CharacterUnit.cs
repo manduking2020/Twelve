@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 using GuildMaster.Data;
+using TacticalTileGame.Data;
 
 /// <summary>
 /// 삭제된 CharacterUnit을 대체하는 간단한 플레이스홀더 클래스
